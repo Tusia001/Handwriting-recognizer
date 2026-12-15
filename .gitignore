@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data, materials & artifacts (do not share/commit dataset)
+Rozpoznawanie pisma odręcznego dataset/
+OPREZENTACJE Z ZAJĘĆ/
+polecenia.jpg
+checkpoints/
+outputs/
+.cache/
+.venv/
+.idea/
