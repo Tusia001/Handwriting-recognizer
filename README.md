@@ -2,7 +2,7 @@
 
 Projekt realizuje zadanie rozpoznawania polskiego pisma odręcznego (imiona, nazwiska, adresy) na zbiorze **14 881** wycinków wyrazów z wykorzystaniem pretrennowanego modelu **TrOCR** (`microsoft/trocr-base-handwritten`) dostrojonego (*fine-tuning*) na posiadanych danych.
 
-> **Uwaga:** Zgodnie z informacją w `polecenia.jpg` (*„brak zgody na udostępnianie danych”*), katalog ze zbiorem danych (`Rozpoznawanie pisma odręcznego dataset/`), prezentacje oraz wagi modelu są wykluczone z repozytorium w `.gitignore`.
+> **Uwaga:** Zgodnie z informacją (*„brak zgody na udostępnianie danych”*), katalog ze zbiorem danych (`Rozpoznawanie pisma odręcznego dataset/`) jest wykluczony z repozytorium w `.gitignore`.
 
 ## Struktura projektu
 
